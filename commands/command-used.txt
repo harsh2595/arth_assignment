@@ -1,0 +1,126 @@
+git clone git@github.com:harsh2595/arth_assignment.git
+ 1989  ls
+ 1990  cd arth_assignment/
+ 1991  ls
+ 1992  clear
+ 1993  cd ..
+ 1994  ls
+ 1995  docker-compose up -d
+ 1996  docker compose up -d
+ 1997  git init
+ 1998  git remote add origin git@github.com:harsh2595/arth_assignment.git
+ 1999  rm -rf
+ 2000  ls
+ 2001  ls -la
+ 2002  rm -rf .git/
+ 2003  clear
+ 2004  git init
+ 2005  git remote add origin git@github.com:harsh2595/arth_assignment.git
+ 2006  clear
+ 2007  git branch -M main
+ 2008  clear
+ 2009  ls
+ 2010  docker build -t devops-assignment .
+ 2011  docker run -d --name nginx-container -p 8080:80 devops-assignment
+ 2012  docker ps
+ 2013  docker run -d --name nginx-container -p 8080:80 devops-assignment
+ 2014  clear
+ 2015  docker run -d --name nginx-container -p 8080:80 devops-assignment
+ 2016  docker ps
+ 2017  docker images
+ 2018  docker ps
+ 2019  docker run -d --name nginx-container1 -p 8080:80 devops-assignment
+ 2020  docker ps
+ 2021  docker stop 1b2bbc99ff84
+ 2022  docker ps
+ 2023  docker images
+ 2024  docker build -t devops-assignment1 .
+ 2025  docker ps
+ 2026  docker run -d --name nginx-container1 -p 8080:80 devops-assignment1
+ 2027  docker ps -a
+ 2028  docker rm 735b2ada50d3
+ 2029  docker rm 1b2bbc99ff84
+ 2030  docker run -d --name nginx-container1 -p 8080:80 devops-assignment1
+ 2031  docker ps
+ 2032  clear
+ 2033  docker compose up -d
+ 2034  clear
+ 2035  docker ps
+ 2036  clear
+ 2037  docker compose up -d
+ 2038  docker ps
+ 2039  clear
+ 2040  docker ps
+ 2041  docker stop 93dbcbdc04ef cd2fa1e177e5
+ 2042  docker rm  93dbcbdc04ef cd2fa1e177e5
+ 2043  docker compose up -d
+ 2044  docker ps
+ 2045  docker compose logs nginx
+ 2046  docker ps -a
+ 2047  docker rm 0e21aaf5679a
+ 2048  docker stop 0e21aaf5679a
+ 2049  docker rm 0e21aaf5679a
+ 2050  docker ps -a
+ 2051  docker images
+ 2052  docker rmi 4832129e70c5 f6df81dba6cc 4832129e70c5
+ 2053  docker images
+ 2054  docker rmi b93e8ad0c71c
+ 2055  docker images
+ 2056  clear
+ 2057  docker compose up -d
+ 2058  docker ps
+ 2059  docker logs nginx-compose
+ 2060  git log --oneline
+ 2061  git checkout -b feature-nginx
+ 2062  git branch
+ 2063  git add .
+ 2064  git commit -m "nginx-docker"
+ 2065  git push origin feature-nginx 
+ 2066  git branch
+ 2067  git branch main
+ 2068  git checkout  main
+ 2069  git checkout feature-nginx 
+ 2070  git branch
+ 2071  clear
+ 2072  git branch
+ 2073  git branch -a
+ 2074  clear
+ 2075  git branch
+ 2076  whoami
+ 2077  hostname
+ 2078  git branch
+ 2079  clear
+ 2080  git branch
+ 2081  hostname
+ 2082  whoami
+ 2083  sudo adduser devopsuser
+ 2084  id devopsuser
+ 2085  sudo usermod -aG sudo devopsuser
+ 2086  groups devopsuser
+ 2087  jenkins --version
+ 2088  systemctl status jenkins
+ 2089  apt list --installed | grep jenkins
+ 2090  dpkg -l | grep jenkins
+ 2091  which jenkins
+ 2092  docker run -d   --name jenkins   -p 8080:8080   -p 50000:50000   -v jenkins_home:/var/jenkins_home   jenkins/jenkins:lts
+ 2093  docker ps -a
+ 2094  docker stop 20161bc9342e 9dc7f4209c4d
+ 2095  docker rm 20161bc9342e 9dc7f4209c4d
+ 2096  docker images
+ 2097  docker run -d   --name jenkins   -p 8080:8080   -p 50000:50000   -v jenkins_home:/var/jenkins_home   jenkins/jenkins:lts
+ 2098  docker ps
+ 2099  cat /var/jenkins_home/secrets/initialAdminPassword
+ 2100  nano /var/jenkins_home/secrets/initialAdminPassword
+ 2101  docker exec 7da9f2382b6e
+ 2102  docker exec -it jenkins docker ps
+ 2103  docker ps
+ 2104  docker exec -it jenkins 
+ 2105  cd /var/
+ 2106  ls
+ 2107  cd 
+ 2108  cd arth_assignment/
+ 2109  ls
+ 2110  docker exec -it jenkins bash
+ 2111  docker ps
+ 2112  history
+harsh@CD-34831:~/arth_assignment (feature-nginx)$ 

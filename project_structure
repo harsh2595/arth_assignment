@@ -4,22 +4,7 @@ devops-practical-assignment/
 ├── docker-compose.yml
 ├── Jenkinsfile
 ├── README.md
-│
 ├── app/
 │   └── index.html
-│
-├── screenshots/
-│   ├── 01-git-clone.png
-│   ├── 02-git-branch-created.png
-│   ├── 03-git-push.png
-│   ├── 04-docker-build.png
-│   ├── 05-nginx-running.png
-│   ├── 06-docker-compose-up.png
-│   ├── 07-ssh-login.png
-│   ├── 08-user-created.png
-│   ├── 09-sudo-access.png
-│   ├── 10-container-logs.png
-│   └── 11-jenkins-pipeline-success.png
-│
 └── commands/
     └── commands-used.txt
