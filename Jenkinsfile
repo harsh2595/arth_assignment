@@ -68,7 +68,7 @@ pipeline {
 
                     docker run -d \
                         --name nginx-container \
-                        -p 8080:80 \
+                        -p 8181:80 \
                         devops-assignment
                 '''
             }
